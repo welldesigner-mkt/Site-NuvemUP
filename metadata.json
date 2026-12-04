@@ -1,0 +1,6 @@
+{
+  "name": "NuvemUP",
+  "description": "Seu sistema na Nuvem para quem não é de TI. Servidor em nuvem gerenciado, faturado em Reais com segurança ISO 27001.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

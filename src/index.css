@@ -1,0 +1,261 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Urbanist', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: 'Urbanist', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: 'Urbanist', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #070A16;
+    color: #ffffff;
+    scrollbar-width: thin;
+    scrollbar-color: #A3F754 #0a1128;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  button,
+  input,
+  select,
+  textarea,
+  .font-display {
+    font-family: 'Urbanist', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+}
+
+/* Custom NuvemUP scrollbar matching published site */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a1128;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #b5ff7b;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #90cc5f;
+}
+
+::-webkit-scrollbar-corner {
+  background: #0a1128;
+}
+
+/* NuvemUP 0.5s hover arrow-reveal button pattern */
+.nuvem-btn {
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.5s ease, color 0.5s ease, border-color 0.5s ease, box-shadow 0.5s ease;
+}
+
+.nuvem-btn-solid:hover,
+.nuvem-btn-solid:focus-visible {
+  background-color: #b5ff7b;
+  color: #0a1128;
+  box-shadow: 0 6px 14px 0 rgba(181, 255, 123, 0.35);
+}
+
+.nuvem-btn .nuvem-btn-arrow {
+  display: inline-flex;
+  width: 0;
+  opacity: 0;
+  margin-left: 0;
+  transform: scale(0);
+  overflow: hidden;
+  transition: width 0.5s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.5s ease, margin-left 0.5s cubic-bezier(0.16, 1, 0.3, 1), transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.nuvem-btn:hover .nuvem-btn-arrow,
+.nuvem-btn:focus-visible .nuvem-btn-arrow {
+  width: 20px;
+  opacity: 1;
+  margin-left: 5px;
+  transform: scale(1);
+}
+
+/* Hero 4-card sibling-shrink & lime radial glow on hover (#page#4) */
+.nuvem-pillar-card {
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  background: linear-gradient(31deg, rgba(10, 17, 40, 0.3) 0.04%, rgba(67, 97, 238, 0.21) 97.44%);
+  box-shadow: 0 4px 12px 0 rgba(0, 0, 0, 0.25);
+}
+
+.nuvem-pillar-icon {
+  border-radius: 18px;
+  background: linear-gradient(31deg, rgba(10, 17, 40, 0.4) 0.04%, rgba(67, 97, 238, 0.4) 97.44%);
+  width: 70px;
+  height: 70px;
+}
+
+.nuvem-pillar-card,
+.nuvem-pillar-title,
+.nuvem-pillar-icon {
+  transition: transform 0.5s ease, background 0.5s ease, color 0.5s ease, box-shadow 0.5s ease;
+}
+
+@media (min-width: 960px) {
+  .nuvem-pillar-grid:hover .nuvem-pillar-card {
+    transform: scale(0.9);
+  }
+
+  .nuvem-pillar-grid .nuvem-pillar-card:hover {
+    transform: scale(1.1);
+    background: radial-gradient(221.93% 158.42% at 1.61% 98.63%, rgba(10, 17, 40, 0.3) 42.2%, rgba(181, 255, 123, 0.3) 100%);
+    box-shadow: 0 4.2px 12.6px 0 rgba(0, 0, 0, 0.25);
+    z-index: 2;
+  }
+
+  .nuvem-pillar-card:hover .nuvem-pillar-title {
+    color: #b5ff7b;
+  }
+
+  .nuvem-pillar-card:hover .nuvem-pillar-icon {
+    background: linear-gradient(31deg, rgba(10, 17, 40, 0.4) 0.04%, rgba(181, 255, 123, 0.4) 97.44%);
+    transform: rotate(-4.078deg);
+  }
+}
+
+/* Bento 01/02/03 cards hover (#page#8, #page#9, #page#10) */
+.nuvem-bento-card {
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.nuvem-bento-card-cyan {
+  background: linear-gradient(31deg, rgba(10, 17, 40, 0.3) 0.04%, rgba(0, 229, 255, 0.3) 97.44%);
+  box-shadow: 0 4px 12px 0 rgba(0, 0, 0, 0.25);
+}
+
+.nuvem-bento-card-lime {
+  background: linear-gradient(31deg, rgba(10, 17, 40, 0.3) 0.04%, rgba(181, 255, 123, 0.3) 97.44%);
+}
+
+.nuvem-bento-icon {
+  width: 56px;
+  height: 56px;
+  transition: width 0.5s ease, height 0.5s ease, border-radius 0.5s ease;
+}
+
+.nuvem-bento-icon svg {
+  width: 24px;
+  height: 24px;
+  transition: width 0.5s ease, height 0.5s ease;
+}
+
+.nuvem-bento-num {
+  font-size: 187.674px;
+  line-height: 200.397px;
+  right: -20px;
+  bottom: 0;
+  color: #90a1b9;
+  opacity: 0.05;
+  transition: font-size 0.5s ease;
+}
+
+@media (min-width: 960px) {
+  .nuvem-bento-card:hover .nuvem-bento-icon {
+    width: 92px;
+    height: 92px;
+    border-radius: 20px;
+  }
+
+  .nuvem-bento-card:hover .nuvem-bento-icon svg {
+    width: 42px;
+    height: 42px;
+  }
+
+  .nuvem-bento-card:hover .nuvem-bento-num {
+    font-size: 288.245px;
+  }
+}
+
+/* Pricing card hover (#page#25) */
+.nuvem-pricing-item {
+  transition: transform 0.5s ease;
+}
+
+.nuvem-pricing-card {
+  transition: box-shadow 0.5s ease;
+}
+
+.nuvem-pricing-item:hover {
+  transform: translateY(-3px);
+}
+
+.nuvem-pricing-item:hover .nuvem-pricing-card {
+  box-shadow: 0px 6px 14px 0 rgba(181, 255, 123, 0.35);
+}
+
+/* FAQ item hover (#page#27) */
+.nuvem-faq-item {
+  transition: transform 0.3s ease;
+}
+
+.nuvem-faq-item:hover {
+  transform: scale(1.03);
+}
+
+/* Bottom CTA surface hover (#page#31) */
+.nuvem-bottom-cta {
+  border-radius: 18px;
+  border: 1px solid rgba(181, 255, 123, 0.2);
+  background: rgba(181, 255, 123, 0.1);
+  transition: background-color 0.5s ease;
+}
+
+.nuvem-bottom-cta:hover {
+  background: rgba(67, 97, 238, 0.1);
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee-scroll 30s linear infinite;
+  will-change: transform;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-marquee {
+    animation: none;
+  }
+  .nuvem-btn,
+  .nuvem-btn .nuvem-btn-arrow,
+  .nuvem-pillar-card,
+  .nuvem-pillar-title,
+  .nuvem-pillar-icon,
+  .nuvem-bento-icon,
+  .nuvem-bento-icon svg,
+  .nuvem-bento-num,
+  .nuvem-pricing-item,
+  .nuvem-pricing-card,
+  .nuvem-faq-item,
+  .nuvem-bottom-cta {
+    transition: none;
+  }
+}

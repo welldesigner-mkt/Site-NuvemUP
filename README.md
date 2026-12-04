@@ -1,11 +1,53 @@
-<div align="center">
+# NuvemUP — Landing Page & Configurador de Servidores
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Aplicação web responsiva para apresentação dos serviços em nuvem da **NuvemUP**, incluindo comparador interativo, configurador de servidor personalizado com cálculo em tempo real, carrinho de máquinas, compartilhamento por URL e portal de login.
 
-  <h1>Built with AI Studio</h2>
+## Principais funcionalidades
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **Landing page responsiva** alinhada em grade de `1440px`, tipografia **Urbanist** (mínimo `14px` em todo o site) e animações com suporte a `prefers-reduced-motion`.
+- **Comparador interativo (Antes × Depois)** operável por mouse, toque ou teclado (`ArrowLeft` / `ArrowRight`).
+- **Configurador de Plano Personalizado** (`/?view=configurador`):
+  - Sliders sincronizados de vCPU e RAM (2 a 48 vCPUs / 2 a 512 GB RAM), armazenamento SSD NVMe (60 GB a 2 TB) e usuários simultâneos.
+  - Seleção de sistema operacional (Linux Ubuntu / Windows Server) e banco de dados (SQL Express, SQL Standard, PostgreSQL).
+  - Cálculo instantâneo em Reais (BRL), presets de servidores, carrinho multi-máquinas e link compartilhável com estado codificado na URL.
+- **Portal de Login** (`/?view=login`) com validação de credenciais no formato `Código.nome` e fluxo de recuperação de senha.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Stack
 
-</div>
+- **React 19** + **TypeScript**
+- **Vite** + **Tailwind CSS v4**
+- **Motion** (`motion/react`) + **Lucide Icons**
+
+## Como executar localmente
+
+```bash
+# Instalar dependências
+npm install
+
+# Rodar servidor de desenvolvimento (http://localhost:3000)
+npm run dev
+
+# Verificar tipagem TypeScript
+npm run lint
+
+# Executar testes unitários
+npm test
+
+# Gerar build de produção em dist/
+npm run build
+```
+
+## Estrutura do projeto
+
+```text
+public/assets/aistudio/   # Imagens, logo e marcas parceiras de ERP
+src/
+  components/             # Seções da landing page, LoginView e ServerConfiguratorView
+  data/                   # Catálogo, regras de preço/validação e testes unitários
+  App.tsx                 # Roteamento por query param e scrollspy
+  index.css               # Estilos globais e estados de interação
+```
+
+## Licença
+
+Distribuído sob a licença MIT. Veja [LICENSE](./LICENSE) para mais detalhes.
