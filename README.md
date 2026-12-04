@@ -1,7 +1,11 @@
 <div align="center">
 
-<a href="https://ais-pre-mbdjzjc5uvgvgmwp2vgzee-914270022613.us-east1.run.app" target="_blank" rel="noreferrer">
-  <img src="./.github/assets/readme-banner.png" alt="NuvemUp Web Experience — Interface Desktop e Mobile" width="100%" />
+<p align="right">
+  <strong>🇧🇷 Português</strong> · <a href="./README.en.md">🇺🇸 English Version</a>
+</p>
+
+<a href="https://nuvemup.com/" target="_blank" rel="noreferrer">
+  <img src="./.github/assets/readme-banner.png" alt="Site NuvemUP — Interface Desktop e Mobile" width="100%" />
 </a>
 
 <br />
@@ -12,8 +16,8 @@
 **Experiência web e configurador interativo de infraestrutura em nuvem para empresas que operam ERPs sem equipe dedicada de TI.**
 
 <p>
-  <a href="https://ais-pre-mbdjzjc5uvgvgmwp2vgzee-914270022613.us-east1.run.app" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Acessar_Projeto_Online_%E2%86%97-B5FF7B?style=for-the-badge&logo=vercel&logoColor=070A16" alt="Acessar Projeto Online" />
+  <a href="https://nuvemup.com/" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Acessar_Projeto_Online_%E2%86%97-B5FF7B?style=for-the-badge&logo=googlechrome&logoColor=070A16" alt="Acessar Projeto Online" />
   </a>
 </p>
 
@@ -128,6 +132,8 @@ nuvemup-web-experience/
 │   ├── App.tsx                        # Orquestração de visualizações e scroll
 │   └── index.css                      # Tokens Tailwind v4 e tipografia Urbanist
 ├── LICENSE                            # Termos de propriedade intelectual (Alterdata Software)
+├── README.md                          # Case Study em Português
+├── README.en.md                       # Case Study em Inglês
 └── package.json
 ```
 
