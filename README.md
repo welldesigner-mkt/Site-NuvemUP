@@ -7,7 +7,7 @@
 <br />
 <br />
 
-# Site NuvemUP | Figma + Vibe-coding
+# Site NuvemUP | Design Engineer Case Study
 
 **Experiência web e configurador interativo de infraestrutura em nuvem para empresas que operam ERPs sem equipe dedicada de TI.**
 
