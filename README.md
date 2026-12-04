@@ -1,35 +1,36 @@
 <div align="center">
 
 <a href="https://ais-pre-mbdjzjc5uvgvgmwp2vgzee-914270022613.us-east1.run.app" target="_blank" rel="noreferrer">
-  <img src="./docs/readme-banner.png" alt="NuvemUp — Interface Desktop e Mobile (1440px Grid & Urbanist Typography)" width="100%" />
+  <img src="./.github/assets/readme-banner.png" alt="NuvemUp Web Experience — Interface Desktop e Mobile" width="100%" />
 </a>
 
 <br />
 <br />
 
-# NuvemUp — Design Engineer Case Study
+# nuvemup-web-experience
 
-**Infraestrutura em nuvem traduzida para quem não é de TI: do Design System no Figma ao configurador interativo em React 19, TypeScript e Tailwind CSS v4.**
+**Experiência web e configurador interativo de infraestrutura em nuvem para empresas que operam ERPs sem equipe dedicada de TI.**
+
+<p>
+  <a href="https://ais-pre-mbdjzjc5uvgvgmwp2vgzee-914270022613.us-east1.run.app" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Acessar_Projeto_Online_%E2%86%97-B5FF7B?style=for-the-badge&logo=vercel&logoColor=070A16" alt="Acessar Projeto Online" />
+  </a>
+</p>
 
 <p>
   <a href="https://react.dev/"><img src="https://img.shields.io/badge/React-19-070A16?style=for-the-badge&logo=react&logoColor=00E5FF" alt="React 19" /></a>
   <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-5.8-070A16?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" /></a>
   <a href="https://tailwindcss.com/"><img src="https://img.shields.io/badge/Tailwind_CSS-v4-070A16?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS v4" /></a>
-  <a href="https://vitejs.dev/"><img src="https://img.shields.io/badge/Vite-6-070A16?style=for-the-badge&logo=vite&logoColor=B5FF7B" alt="Vite" /></a>
+  <a href="https://vitejs.dev/"><img src="https://img.shields.io/badge/Vite-8-070A16?style=for-the-badge&logo=vite&logoColor=B5FF7B" alt="Vite" /></a>
   <a href="https://motion.dev/"><img src="https://img.shields.io/badge/Motion-12-070A16?style=for-the-badge&logo=framer&logoColor=FFFFFF" alt="Motion" /></a>
   <a href="https://www.figma.com/"><img src="https://img.shields.io/badge/Figma-Design_System-070A16?style=for-the-badge&logo=figma&logoColor=B5FF7B" alt="Figma" /></a>
 </p>
 
-<h3>
-  <a href="https://ais-pre-mbdjzjc5uvgvgmwp2vgzee-914270022613.us-east1.run.app" target="_blank" rel="noreferrer"><strong>Acessar Live Demo ↗</strong></a>
-</h3>
-
 <p>
-  <a href="#sobre-o-projeto">Sobre o Projeto</a> ·
-  <a href="#a-ponte-design--código">Design → Código</a> ·
-  <a href="#decisões-de-uiux--engenharia">Decisões de UI/UX</a> ·
-  <a href="#configurador-interativo">Configurador</a> ·
-  <a href="#arquitetura--execução">Arquitetura</a> ·
+  <a href="#o-produto-e-o-problema">Produto</a> ·
+  <a href="#preview-em-execução">Preview</a> ·
+  <a href="#do-figma-ao-código">Do Figma ao Código</a> ·
+  <a href="#stack--performance">Stack & Performance</a> ·
   <a href="#nota-legal">Nota Legal</a>
 </p>
 
@@ -39,117 +40,111 @@
 
 ---
 
-## Sobre o Projeto
+## O Produto e o Problema
 
-Pequenas e médias empresas que operam ERPs contábeis e fiscais costumam adiar a migração para a nuvem por três fricções recorrentes: **jargão técnico excessivo**, **precificação imprevisível em dólar** e **medo de indisponibilidade**.
+O **NuvemUp** é uma plataforma de servidores gerenciados em nuvem voltada para escritórios contábeis, comércios e PMEs que precisam rodar seus sistemas de gestão (ERPs) remotamente, sem depender de equipe técnica interna.
 
-O **NuvemUp** foi projetado para eliminar essas barreiras através de uma experiência direta e verificável:
-- **Linguagem orientada ao negócio:** troca de especificações opacas por benefícios tangíveis (criptografia, ISO 27001, acesso remoto e backup automático).
-- **Comparativo interativo "Antes vs. Depois":** slider manipulável por ponteiro e teclado que evidencia o ganho operacional frente ao servidor local.
-- **Previsibilidade financeira em Reais (BRL):** planos fechados e configurador de servidor customizado sem taxas ocultas ou variação cambial.
+**Qual problema a interface resolve:**
+- **Elimina o jargão técnico:** traduz especificações de infraestrutura em benefícios operacionais claros (criptografia, certificação ISO 27001, acesso remoto e backup automático).
+- **Substitui a incerteza cambial por previsibilidade:** apresenta planos fechados e um **Configurador Interativo em Reais (BRL)** que calcula vCPU, RAM, SSD NVMe, usuários e banco SQL Server em tempo real.
+- **Evidencia valor na primeira dobra:** utiliza um comparador interativo *Antes vs. Depois* manipulável por mouse, toque e teclado para contrastar servidor local e nuvem gerenciada.
 
 ---
 
-## A Ponte Design → Código
+## Preview em Execução
 
-O objetivo deste repositório é documentar a transição fiel entre o **protótipo no Figma** e a **implementação em produção**, preservando tokens visuais, ritmo tipográfico e micro-interações.
+Navegação contínua da landing page, interação com o comparador *Antes vs. Depois* e recálculo instantâneo de preço no configurador de servidores:
 
 <div align="center">
-  <img src="./docs/design-to-code.png" alt="Ponte entre Tokens do Figma e Componentes React em Produção" width="100%" />
+  <img src="./.github/assets/nuvemup-demo.gif" alt="Demonstração em vídeo da navegação, comparador interativo e configurador NuvemUp" width="100%" />
 </div>
 
-### Mapeamento Figma → Implementação
+---
 
-| Camada do Sistema | Especificação no Figma | Implementação em Código |
+## Do Figma ao Código
+
+A interface foi concebida no **Figma** (Design System, grid de `1440px`, estados de hover e protótipo de fluxos) e traduzida para código de produção mantendo fidelidade milimétrica de tokens, contraste e micro-interações.
+
+<div align="center">
+  <img src="./.github/assets/design-to-code.png" alt="Tradução dos tokens de Design System no Figma para componentes React em produção" width="100%" />
+</div>
+
+### Paleta de Cores
+
+| Token | Hex | Aplicação na Interface |
 | :--- | :--- | :--- |
-| **Paleta & Superfícies** | Abyss Navy (`#070A16`), Surface (`#0A1128`), Neon Lime (`#B5FF7B`), Cyan Pulse (`#00E5FF`) | Tokens Tailwind v4 e variáveis semânticas em `src/index.css` |
-| **Tipografia & Escala** | Família **Urbanist** (`400–800`), piso legível `≥ 14px` e alinhamento numérico | `@theme` em `src/index.css` com `font-variant-numeric: tabular-nums` nos valores dinâmicos |
-| **Grid & Enquadramento** | Container máximo de `1440px`, raios `18px` / `32px` e hero com máscara suave | `max-w-[1440px]` alinhando Navbar e Hero, com `clamp(580px, 46vw, 780px)` |
-| **Micro-interações** | Hover expansivo com gradiente lime-to-cyan, transições suaves e feedback tátil | Curva `cubic-bezier(0.2, 0.8, 0.2, 1)` de `0.5s` e `<MotionConfig reducedMotion="user">` |
-| **Regras de Precificação** | Catálogo sincronizado entre cards de planos e sliders do configurador | Funções puras testadas (`matchCatalogPlan`, `calculateServerPrice`) em `src/data/nuvemupContent.ts` |
+| **Abyss Navy** | `#070A16` | Plano de fundo principal com alto contraste para leitura prolongada |
+| **Surface Navy** | `#0A1128` | Superfícies elevadas, cards de planos, barra fixa e painéis do configurador |
+| **Neon Lime** | `#B5FF7B` | Ação primária (CTAs), destaques de título e indicadores ativos |
+| **Cyan Pulse** | `#00E5FF` | Gradientes direcionais de hover, controles de memória e realce de bordas |
 
----
+### Tipografia e Decisões Visuais
 
-## Decisões de UI/UX & Engenharia
-
-1. **Piso tipográfico rigoroso (`≥ 14px`):** todo micro-texto, rótulo de formulário, badge e legenda de rodapé respeita o mínimo de `14px` (`0.875rem`), elevando legibilidade em telas densas e evitando zoom indesejado em iOS.
-2. **Hero aspect-responsive para telas ultrawide:** em vez de altura fixa rígida (`min-h-[850px]`) que ampliava e cortava o retrato em monitores `1440px+`, o container usa `lg:h-[clamp(580px,46vw,780px)]` com enquadramento `object-cover object-top` e máscaras direcionais, preservando o sujeito inteiro e a leitura do título à esquerda.
-3. **Alinhamento estrutural único (`1440px`):** barra de navegação, título principal, comparador, grade de planos e rodapé compartilham exatamente a mesma borda esquerda e largura máxima, reduzindo ruído visual.
-4. **Acessibilidade nativa e redução de movimento:** suporte completo a teclado no comparador (`ArrowLeft`/`ArrowRight`), fechamento via `Escape` no menu mobile, contraste verificado e respeito automático a `prefers-reduced-motion`.
-5. **Motor de cálculo desacoplado e testado:** a lógica de correspondência de planos, limites de recursos e cálculo mensal em BRL vive fora da camada React e é validada por suíte em `node:test`.
-
----
-
-## Configurador Interativo
-
-O configurador de **Plano Personalizado** (`?view=configurador`) traduz sliders contínuos de **vCPU**, **Memória RAM**, **SSD NVMe**, **Usuários**, **Sistema Operacional** e **Banco de Dados SQL Server** em uma estimativa instantânea com suporte a múltiplas máquinas e compartilhamento por URL.
+- **Família tipográfica única:** fonte **Urbanist** (`400` a `800`) carregada globalmente e mapeada em `@theme` (`--font-sans` e `--font-display`) no `src/index.css`.
+- **Piso mínimo de legibilidade (`≥ 14px`):** nenhum rótulo, badge, legenda ou item de formulário fica abaixo de `14px` (`0.875rem`), garantindo conforto visual e evitando zoom automático em dispositivos iOS.
+- **Alinhamento numérico (`tabular-nums`):** aplicado em contadores de recursos e valores monetários para impedir saltos de layout durante a manipulação dos sliders.
+- **Hero aspect-responsive:** em telas largas (`1440px+`), a altura escala com `lg:h-[clamp(580px,46vw,780px)]` combinada a `object-cover object-top` e máscaras suaves, preservando o enquadramento completo do retrato e o alinhamento à esquerda junto à barra de navegação.
+- **Estados de hover e movimento:** cards e botões usam curva `cubic-bezier(0.2, 0.8, 0.2, 1)` (`0.5s`) com preenchimento gradual lime-to-cyan, respeitando `<MotionConfig reducedMotion="user">`.
 
 <div align="center">
-  <img src="./docs/configurator-preview.png" alt="Configurador Interativo de Servidor NuvemUp em Produção" width="100%" />
+  <img src="./.github/assets/configurator-preview.png" alt="Configurador Interativo de Plano Personalizado NuvemUp" width="100%" />
 </div>
-
-- **Sincronização automática de catálogo:** ao ajustar vCPU e RAM para uma combinação equivalente (ex.: `4 vCPU / 6 GB`), o painel identifica automaticamente o plano base correspondente (`Servidor 5`).
-- **Carrinho de múltiplas máquinas:** permite montar ambientes completos (ex.: servidor de aplicação + banco de dados) com cálculo consolidado em tempo real.
-- **Estado compartilhável via URL & `localStorage`:** cada configuração pode ser copiada como link direto (`?view=configurador&vcpu=...`) ou retomada entre sessões.
 
 ---
 
-## Arquitetura & Execução
+## Stack & Performance
 
-### Estrutura do Projeto
+### Tecnologias e Ferramentas
+
+- **Interface & Estado:** React 19 + TypeScript com componentização modular e roteamento leve via query string (`?view=configurador`, `?view=login`).
+- **Estilização:** Tailwind CSS v4 (`@tailwindcss/vite`) com tokens semânticos centralizados em `src/index.css`, eliminando CSS duplicado.
+- **Animações:** Motion (`motion/react`) configurado para respeitar `prefers-reduced-motion` do sistema operacional.
+- **Design & Fluxo:** Design System e prototipação no **Figma**, com motor de precificação e correspondência de catálogo isolado em funções puras testadas via `node:test`.
+- **Acessibilidade & Otimização:** suporte a navegação por teclado (`ArrowLeft`/`ArrowRight` no comparador, `Escape` para fechar o menu mobile), limpeza de ativos não utilizados e carregamento otimizado de imagens.
+
+### Estrutura de Pastas
 
 ```text
-nuvemup-landing/
-├── docs/                            # Ativos visuais do Case Study no README
-│   ├── readme-banner.png            # Mockup Desktop + Mobile (1200x600)
-│   ├── design-to-code.png           # Ponte Design System → Componentes
-│   └── configurator-preview.png     # Captura do Configurador em produção
-├── public/assets/aistudio/          # Imagens de UI e logotipos de ERPs integrados
+nuvemup-web-experience/
+├── .github/
+│   └── assets/                        # Mockups, captura Do Figma ao Código e GIF demo
+├── public/
+│   └── assets/aistudio/               # Imagens otimizadas da interface e logos de ERPs
 ├── src/
 │   ├── components/
-│   │   ├── Navbar.tsx               # Navegação responsiva + menu mobile acessível
-│   │   ├── HeroSection.tsx          # Hero 1440px com máscara e retrato responsivo
-│   │   ├── BenefitsSection.tsx      # Grade de valor + destaque de confiabilidade
-│   │   ├── ComparisonSection.tsx    # Slider interativo Antes/Depois
-│   │   ├── PlansSection.tsx         # Planos pré-configurados + entrada do configurador
-│   │   ├── ServerConfiguratorView.tsx # Configurador customizado, carrinho e URL state
-│   │   ├── IntegrationsSection.tsx  # Carrossel de ERPs suportados
-│   │   ├── FaqSection.tsx           # Perguntas frequentes em acordeão acessível
-│   │   ├── Footer.tsx               # Rodapé institucional
-│   │   └── LoginView.tsx            # Acesso à Área do Cliente
+│   │   ├── Navbar.tsx                 # Barra fixa 1440px e menu mobile acessível
+│   │   ├── HeroSection.tsx            # Dobra principal responsiva com máscara gradual
+│   │   ├── BenefitsSection.tsx        # Grade de valor e destaque de confiabilidade
+│   │   ├── ComparisonSection.tsx      # Slider interativo Antes/Depois (mouse + teclado)
+│   │   ├── PlansSection.tsx           # Planos pré-configurados e entrada do configurador
+│   │   ├── ServerConfiguratorView.tsx # Configurador em BRL, carrinho e estado na URL
+│   │   ├── IntegrationsSection.tsx    # Carrossel contínuo de ERPs integrados
+│   │   ├── FaqSection.tsx             # Perguntas frequentes em acordeão acessível
+│   │   ├── Footer.tsx                 # Rodapé institucional
+│   │   └── LoginView.tsx              # Tela de acesso à Área do Cliente
 │   ├── data/
-│   │   ├── nuvemupContent.ts        # Conteúdo, catálogo de planos e motor de cálculo
-│   │   └── nuvemupContent.test.ts   # Testes unitários da lógica de planos e preços
-│   ├── App.tsx                      # Orquestração de rotas por query string (?view=)
-│   └── index.css                    # Tokens Tailwind v4 e tipografia Urbanist
-├── LICENSE                          # Aviso de propriedade intelectual Alterdata Software
+│   │   ├── nuvemupContent.ts          # Catálogo, textos e motor puro de precificação
+│   │   └── nuvemupContent.test.ts     # Testes unitários da lógica de planos e cálculo
+│   ├── App.tsx                        # Orquestração de visualizações e scroll
+│   └── index.css                      # Tokens Tailwind v4 e tipografia Urbanist
+├── LICENSE                            # Termos de propriedade intelectual (Alterdata Software)
 └── package.json
 ```
 
-### Rodando Localmente
-
-**Pré-requisitos:** Node.js `>= 20` e npm.
+### Executando Localmente
 
 ```bash
-# 1. Instalar dependências
+# Instalar dependências
 npm install
 
-# 2. Iniciar servidor de desenvolvimento (http://localhost:3000)
+# Rodar servidor de desenvolvimento (http://localhost:3000)
 npm run dev
+
+# Verificar tipagem, rodar testes unitários e gerar build de produção
+npm run lint
+npm test
+npm run build
 ```
-
-### Scripts de Qualidade e Build
-
-```bash
-npm run lint    # Verificação de tipos TypeScript (tsc --noEmit)
-npm test        # Testes unitários do motor de planos e precificação (node --test)
-npm run build   # Build de produção otimizado em dist/
-npm run preview # Pré-visualização local do bundle gerado
-```
-
-### Deploy Estático (Vercel, Netlify ou GitHub Pages)
-
-O projeto gera um bundle 100% estático em `dist/` via `npm run build`, pronto para publicação imediata em **Vercel**, **Netlify** ou **GitHub Pages** sem dependência de backend.
 
 ---
 
@@ -157,4 +152,4 @@ O projeto gera um bundle 100% estático em `dist/` via `npm run build`, pronto p
 
 > **Nota Legal:** Este projeto foi desenvolvido sob contrato de trabalho (CLT) para a Alterdata Software. Todos os direitos patrimoniais, marcas e ativos visuais pertencem à Alterdata Software. A publicação tem finalidade exclusivamente expositiva para demonstração de portfólio de design.
 
-Consulte o arquivo [`LICENSE`](./LICENSE) para detalhes sobre restrições de uso e propriedade intelectual.
+Consulte [`LICENSE`](./LICENSE) para mais informações.
