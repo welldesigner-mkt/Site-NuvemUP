@@ -1,5 +1,7 @@
 # NuvemUP — Landing Page & Configurador de Servidores
 
+> **Nota Legal:** Este projeto foi desenvolvido sob contrato de trabalho (CLT) para a Alterdata Software. Todos os direitos patrimoniais, marcas e ativos visuais pertencem à Alterdata Software. A publicação tem finalidade exclusivamente expositiva para demonstração de portfólio de design.
+
 Aplicação web responsiva para apresentação dos serviços em nuvem da **NuvemUP**, incluindo comparador interativo, configurador de servidor personalizado com cálculo em tempo real, carrinho de máquinas, compartilhamento por URL e portal de login.
 
 ## Principais funcionalidades
@@ -48,6 +50,6 @@ src/
   index.css               # Estilos globais e estados de interação
 ```
 
-## Licença
+## Nota Legal e Direitos Autorais
 
-Distribuído sob a licença MIT. Veja [LICENSE](./LICENSE) para mais detalhes.
+**Nota Legal:** Este projeto foi desenvolvido sob contrato de trabalho (CLT) para a Alterdata Software. Todos os direitos patrimoniais, marcas e ativos visuais pertencem à Alterdata Software. A publicação tem finalidade exclusivamente expositiva para demonstração de portfólio de design. Veja [LICENSE](./LICENSE) para mais detalhes.
