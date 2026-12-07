@@ -44,7 +44,7 @@ export const LoginView: React.FC<LoginViewProps> = ({ onBackToSite }) => {
       {/* Left Hero Photo Panel (~58% width on desktop) */}
       <div className="relative flex min-h-[340px] flex-col justify-between overflow-hidden p-8 sm:p-12 lg:col-span-7 lg:min-h-screen">
         <img
-          src="/assets/aistudio/bg_406fab92.png"
+          src="/assets/images/login-bg.png"
           alt="Gestora sorrindo com tablet no escritório utilizando NuvemUP"
           width={1204}
           height={1080}

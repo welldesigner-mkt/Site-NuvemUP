@@ -113,7 +113,9 @@ nuvemup-web-experience/
 ├── .github/
 │   └── assets/                        # Mockups, captura Do Figma ao Código e GIF demo
 ├── public/
-│   └── assets/aistudio/               # Imagens otimizadas da interface e logos de ERPs
+│   └── assets/
+│       ├── images/                    # Fotografia de interface e logotipo principal
+│       └── logos/                     # Logotipos dos sistemas ERP integrados
 ├── src/
 │   ├── components/
 │   │   ├── Navbar.tsx                 # Barra fixa 1440px e menu mobile acessível
@@ -123,11 +125,15 @@ nuvemup-web-experience/
 │   │   ├── PlansSection.tsx           # Planos pré-configurados e entrada do configurador
 │   │   ├── ServerConfiguratorView.tsx # Configurador em BRL, carrinho e estado na URL
 │   │   ├── IntegrationsSection.tsx    # Carrossel contínuo de ERPs integrados
+│   │   ├── SecuritySection.tsx        # Bloco de certificações e conformidade ISO 27001
 │   │   ├── FaqSection.tsx             # Perguntas frequentes em acordeão acessível
+│   │   ├── BottomCtaSection.tsx       # Chamada final de conversão
+│   │   ├── ParallaxReveal.tsx         # Primitiva de animação com suporte a reduced motion
 │   │   ├── Footer.tsx                 # Rodapé institucional
 │   │   └── LoginView.tsx              # Tela de acesso à Área do Cliente
 │   ├── data/
-│   │   ├── nuvemupContent.ts          # Catálogo, textos e motor puro de precificação
+│   │   ├── nuvemupContent.ts          # Catálogo, textos e validações
+│   │   ├── serverConfigurator.ts      # Motor puro de precificação e correspondência de VMs
 │   │   └── nuvemupContent.test.ts     # Testes unitários da lógica de planos e cálculo
 │   ├── App.tsx                        # Orquestração de visualizações e scroll
 │   └── index.css                      # Tokens Tailwind v4 e tipografia Urbanist

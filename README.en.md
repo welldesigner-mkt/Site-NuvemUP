@@ -113,7 +113,9 @@ nuvemup-web-experience/
 ├── .github/
 │   └── assets/                        # README showcase visuals, Figma-to-Code map & GIF
 ├── public/
-│   └── assets/aistudio/               # Optimized UI photography & ERP partner logos
+│   └── assets/
+│       ├── images/                    # UI photography & primary brand logo
+│       └── logos/                     # Integrated ERP partner logos
 ├── src/
 │   ├── components/
 │   │   ├── Navbar.tsx                 # 1440px sticky navigation & accessible mobile drawer
@@ -123,11 +125,15 @@ nuvemup-web-experience/
 │   │   ├── PlansSection.tsx           # Tiered pricing cards & custom configurator entry
 │   │   ├── ServerConfiguratorView.tsx # Real-time BRL estimator, cart & URL state sync
 │   │   ├── IntegrationsSection.tsx    # Continuous ERP compatibility marquee
+│   │   ├── SecuritySection.tsx        # Compliance & ISO 27001 certification section
 │   │   ├── FaqSection.tsx             # Accessible FAQ accordion
+│   │   ├── BottomCtaSection.tsx       # Bottom conversion section
+│   │   ├── ParallaxReveal.tsx         # Motion reveal wrapper respecting reduced motion
 │   │   ├── Footer.tsx                 # Institutional footer
 │   │   └── LoginView.tsx              # Client Portal login view
 │   ├── data/
-│   │   ├── nuvemupContent.ts          # Content model, VM catalog & pricing functions
+│   │   ├── nuvemupContent.ts          # Content model & form validation utilities
+│   │   ├── serverConfigurator.ts      # Pure VM catalog matching & BRL pricing engine
 │   │   └── nuvemupContent.test.ts     # Unit tests for catalog matching & BRL pricing
 │   ├── App.tsx                        # View orchestration & smooth section scrolling
 │   └── index.css                    # Tailwind v4 tokens & Urbanist font setup
