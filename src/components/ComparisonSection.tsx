@@ -5,12 +5,12 @@ import { COMPARISON_ROWS, clampSliderPercentage } from '../data/nuvemupContent';
 import { ParallaxReveal } from './ParallaxReveal';
 
 export const ComparisonSection: React.FC = () => {
-  const [sliderPos, setSliderPos] = useState<number>(5);
+  const shouldReduceMotion = useReducedMotion();
+  const [sliderPos, setSliderPos] = useState<number>(() => (shouldReduceMotion ? 50 : 5));
   const [isDragging, setIsDragging] = useState<boolean>(false);
   const hasInteractedRef = useRef<boolean>(false);
   const animFrameRef = useRef<number | null>(null);
   const containerRef = useRef<HTMLDivElement | null>(null);
-  const shouldReduceMotion = useReducedMotion();
 
   const animateTo = useCallback(
     (from: number, to: number) => {
@@ -43,14 +43,13 @@ export const ComparisonSection: React.FC = () => {
     [shouldReduceMotion]
   );
 
-  // Auto-reveal comparison slider to 50% when entering viewport, matching nuvemup.com
   useEffect(() => {
     const el = containerRef.current;
     if (!el) return;
 
     if (shouldReduceMotion) {
-      setSliderPos(50);
-      return;
+      const frame = requestAnimationFrame(() => setSliderPos(50));
+      return () => cancelAnimationFrame(frame);
     }
 
     const observer = new IntersectionObserver(

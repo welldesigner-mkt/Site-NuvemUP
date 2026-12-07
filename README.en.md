@@ -111,19 +111,22 @@ Designed end-to-end in **Figma** (`1440px` layout grid, color tokens, hover stat
 ```text
 nuvemup-web-experience/
 ├── .github/
-│   └── assets/                        # README showcase visuals, Figma-to-Code map & GIF
+│   ├── assets/                        # README showcase visuals, Figma-to-Code map & GIF
+│   └── workflows/ci.yml               # Lint, unit test & production build pipeline
 ├── public/
-│   └── assets/
-│       ├── images/                    # UI photography & primary brand logo
-│       └── logos/                     # Integrated ERP partner logos
+│   ├── assets/
+│   │   ├── images/                    # Optimized WebP photography & primary brand logo
+│   │   └── logos/                     # Integrated ERP partner logos
+│   └── favicon.svg
 ├── src/
 │   ├── components/
+│   │   ├── configurator/              # Modular configurator subcomponents (sliders, summary, modals)
 │   │   ├── Navbar.tsx                 # 1440px sticky navigation & accessible mobile drawer
 │   │   ├── HeroSection.tsx            # Aspect-responsive hero with directional masks
 │   │   ├── BenefitsSection.tsx        # Value proposition grid & reliability showcase
 │   │   ├── ComparisonSection.tsx      # Pointer + keyboard Before/After slider
 │   │   ├── PlansSection.tsx           # Tiered pricing cards & custom configurator entry
-│   │   ├── ServerConfiguratorView.tsx # Real-time BRL estimator, cart & URL state sync
+│   │   ├── ServerConfiguratorView.tsx # Real-time BRL estimator & URL state orchestration
 │   │   ├── IntegrationsSection.tsx    # Continuous ERP compatibility marquee
 │   │   ├── SecuritySection.tsx        # Compliance & ISO 27001 certification section
 │   │   ├── FaqSection.tsx             # Accessible FAQ accordion
@@ -135,8 +138,9 @@ nuvemup-web-experience/
 │   │   ├── nuvemupContent.ts          # Content model & form validation utilities
 │   │   ├── serverConfigurator.ts      # Pure VM catalog matching & BRL pricing engine
 │   │   └── nuvemupContent.test.ts     # Unit tests for catalog matching & BRL pricing
-│   ├── App.tsx                        # View orchestration & smooth section scrolling
-│   └── index.css                    # Tailwind v4 tokens & Urbanist font setup
+│   ├── App.tsx                        # Lazy-loaded view orchestration & smooth scrolling
+│   └── index.css                      # Tailwind v4 tokens & Urbanist font setup
+├── eslint.config.js                   # ESLint 9 flat config for React & TypeScript
 ├── LICENSE                            # Intellectual property notice (Alterdata Software)
 ├── README.md                          # Portuguese Case Study
 ├── README.en.md                       # English Case Study

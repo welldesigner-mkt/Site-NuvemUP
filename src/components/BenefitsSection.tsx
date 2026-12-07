@@ -61,7 +61,7 @@ export const BenefitsSection: React.FC<BenefitsSectionProps> = ({ onExploreFeatu
           <ParallaxReveal direction="right" distance={180} className="flex justify-center lg:col-span-7 lg:justify-end">
             <div className="w-full max-w-[560px] overflow-hidden rounded-[22px] shadow-[0_24px_60px_rgba(0,0,0,0.55)]">
               <img
-                src="/assets/images/benefits-remote-work.png"
+                src="/assets/images/benefits-remote-work.webp"
                 alt="Gestor trabalhando remotamente com o NuvemUP em seu notebook"
                 width={684}
                 height={894}

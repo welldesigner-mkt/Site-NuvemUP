@@ -31,7 +31,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onStartJourney }) => {
           <div className="relative mx-auto flex h-full w-full max-w-[1920px] justify-end overflow-hidden">
             <div className="relative h-full w-auto shrink-0">
               <img
-                src="/assets/images/hero-banner.png"
+                src="/assets/images/hero-banner.webp"
                 alt="Empresário utilizando sistema na nuvem em tablet no escritório"
                 width={1920}
                 height={935}
@@ -102,7 +102,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onStartJourney }) => {
         <div className="relative mt-2 w-full overflow-hidden sm:hidden">
           <div className="relative flex w-full justify-end overflow-hidden">
             <img
-              src="/assets/images/hero-banner.png"
+              src="/assets/images/hero-banner.webp"
               alt="Empresário utilizando sistema na nuvem em tablet no escritório"
               width={1920}
               height={935}

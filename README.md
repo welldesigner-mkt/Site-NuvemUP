@@ -111,19 +111,22 @@ A interface foi concebida no **Figma** (Design System, grid de `1440px`, estados
 ```text
 nuvemup-web-experience/
 ├── .github/
-│   └── assets/                        # Mockups, captura Do Figma ao Código e GIF demo
+│   ├── assets/                        # Mockups, captura Do Figma ao Código e GIF demo
+│   └── workflows/ci.yml               # Pipeline de lint, testes unitários e build
 ├── public/
-│   └── assets/
-│       ├── images/                    # Fotografia de interface e logotipo principal
-│       └── logos/                     # Logotipos dos sistemas ERP integrados
+│   ├── assets/
+│   │   ├── images/                    # Imagens WebP otimizadas e logotipo principal
+│   │   └── logos/                     # Logotipos dos sistemas ERP integrados
+│   └── favicon.svg
 ├── src/
 │   ├── components/
+│   │   ├── configurator/              # Subcomponentes do configurador (sliders, resumo, modais)
 │   │   ├── Navbar.tsx                 # Barra fixa 1440px e menu mobile acessível
 │   │   ├── HeroSection.tsx            # Dobra principal responsiva com máscara gradual
 │   │   ├── BenefitsSection.tsx        # Grade de valor e destaque de confiabilidade
 │   │   ├── ComparisonSection.tsx      # Slider interativo Antes/Depois (mouse + teclado)
 │   │   ├── PlansSection.tsx           # Planos pré-configurados e entrada do configurador
-│   │   ├── ServerConfiguratorView.tsx # Configurador em BRL, carrinho e estado na URL
+│   │   ├── ServerConfiguratorView.tsx # Orquestração do configurador em BRL e estado na URL
 │   │   ├── IntegrationsSection.tsx    # Carrossel contínuo de ERPs integrados
 │   │   ├── SecuritySection.tsx        # Bloco de certificações e conformidade ISO 27001
 │   │   ├── FaqSection.tsx             # Perguntas frequentes em acordeão acessível
@@ -135,8 +138,9 @@ nuvemup-web-experience/
 │   │   ├── nuvemupContent.ts          # Catálogo, textos e validações
 │   │   ├── serverConfigurator.ts      # Motor puro de precificação e correspondência de VMs
 │   │   └── nuvemupContent.test.ts     # Testes unitários da lógica de planos e cálculo
-│   ├── App.tsx                        # Orquestração de visualizações e scroll
+│   ├── App.tsx                        # Orquestração de rotas com code splitting (lazy)
 │   └── index.css                      # Tokens Tailwind v4 e tipografia Urbanist
+├── eslint.config.js                   # Regras ESLint 9 para React e TypeScript
 ├── LICENSE                            # Termos de propriedade intelectual (Alterdata Software)
 ├── README.md                          # Case Study em Português
 ├── README.en.md                       # Case Study em Inglês

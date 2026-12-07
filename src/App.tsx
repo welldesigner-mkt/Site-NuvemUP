@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from 'react';
+import { Suspense, lazy, useCallback, useEffect, useState } from 'react';
 import { MotionConfig } from 'motion/react';
 import { Navbar } from './components/Navbar';
 import { HeroSection } from './components/HeroSection';
@@ -11,8 +11,15 @@ import { PricingSection } from './components/PricingSection';
 import { FaqSection } from './components/FaqSection';
 import { BottomCtaSection } from './components/BottomCtaSection';
 import { Footer } from './components/Footer';
-import { LoginView } from './components/LoginView';
-import { ServerConfiguratorView } from './components/ServerConfiguratorView';
+
+const LoginView = lazy(() =>
+  import('./components/LoginView').then((mod) => ({ default: mod.LoginView }))
+);
+const ServerConfiguratorView = lazy(() =>
+  import('./components/ServerConfiguratorView').then((mod) => ({
+    default: mod.ServerConfiguratorView,
+  }))
+);
 
 type AppPage = 'site' | 'login' | 'configurator';
 
@@ -32,6 +39,18 @@ function getInitialPage(): AppPage {
   return 'site';
 }
 
+function ViewFallback() {
+  return (
+    <div
+      className="flex min-h-screen items-center justify-center bg-[#070A16]"
+      aria-busy="true"
+      aria-label="Carregando"
+    >
+      <div className="h-8 w-8 animate-spin rounded-full border-2 border-[#B5FF7B]/30 border-t-[#B5FF7B]" />
+    </div>
+  );
+}
+
 export default function App() {
   const [page, setPage] = useState<AppPage>(getInitialPage);
   const [activeSection, setActiveSection] = useState<string>('');
@@ -44,7 +63,6 @@ export default function App() {
     return () => window.removeEventListener('popstate', handlePopState);
   }, []);
 
-  // Scrollspy tracking matching UIkit uk-scrollspy-nav
   useEffect(() => {
     if (page !== 'site') return;
 
@@ -108,7 +126,9 @@ export default function App() {
     return (
       <MotionConfig reducedMotion="user">
         <main>
-          <LoginView onBackToSite={() => navigateToSite()} />
+          <Suspense fallback={<ViewFallback />}>
+            <LoginView onBackToSite={() => navigateToSite()} />
+          </Suspense>
         </main>
       </MotionConfig>
     );
@@ -118,7 +138,9 @@ export default function App() {
     return (
       <MotionConfig reducedMotion="user">
         <main>
-          <ServerConfiguratorView onBackToPlans={() => navigateToSite('planos')} />
+          <Suspense fallback={<ViewFallback />}>
+            <ServerConfiguratorView onBackToPlans={() => navigateToSite('planos')} />
+          </Suspense>
         </main>
       </MotionConfig>
     );
