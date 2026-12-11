@@ -4,7 +4,7 @@
   <a href="./README.md">🇧🇷 Versão em Português</a> · <strong>🇺🇸 English</strong>
 </p>
 
-<a href="https://nuvemup.com/" target="_blank" rel="noreferrer">
+<a href="https://sitenuvemup.netlify.app/" target="_blank" rel="noreferrer">
   <img src="./.github/assets/readme-banner.png" alt="Site NuvemUP — Desktop and Mobile Interface" width="100%" />
 </a>
 
@@ -16,8 +16,11 @@
 **Web experience and interactive cloud infrastructure configurator built for businesses running mission-critical ERPs without a dedicated IT team.**
 
 <p>
+  <a href="https://sitenuvemup.netlify.app/" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/View_Live_Demo_%E2%86%97-B5FF7B?style=for-the-badge&logo=netlify&logoColor=070A16" alt="View Live Demo" />
+  </a>
   <a href="https://nuvemup.com/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/View_Live_Project_%E2%86%97-B5FF7B?style=for-the-badge&logo=googlechrome&logoColor=070A16" alt="View Live Project" />
+    <img src="https://img.shields.io/badge/Official_Site_(nuvemup.com)_%E2%86%97-00E5FF?style=for-the-badge&logo=googlechrome&logoColor=070A16" alt="Official Site NuvemUP" />
   </a>
 </p>
 
@@ -91,7 +94,7 @@ Designed end-to-end in **Figma** (`1440px` layout grid, color tokens, hover stat
 - **Motion & Hover Craft:** cards and buttons transition on `cubic-bezier(0.2, 0.8, 0.2, 1)` (`0.5s`) with lime-to-cyan gradient expansion, wrapped in `<MotionConfig reducedMotion="user">` to honor system accessibility preferences.
 
 <div align="center">
-  <img src="./.github/assets/configurator-preview.png" alt="NuvemUP Interactive Custom Server Configurator" width="100%" />
+  <img src="./.github/assets/configurator-demo.gif" alt="Interactive walkthrough of NuvemUP Custom Server Configurator" width="100%" />
 </div>
 
 ---
@@ -117,6 +120,7 @@ nuvemup-web-experience/
 │   ├── assets/
 │   │   ├── images/                    # Optimized WebP photography & primary brand logo
 │   │   └── logos/                     # Integrated ERP partner logos
+│   ├── _redirects                     # Netlify SPA fallback routing rule
 │   └── favicon.svg
 ├── src/
 │   ├── components/
@@ -142,6 +146,7 @@ nuvemup-web-experience/
 │   └── index.css                      # Tailwind v4 tokens & Urbanist font setup
 ├── eslint.config.js                   # ESLint 9 flat config for React & TypeScript
 ├── LICENSE                            # Intellectual property notice (Alterdata Software)
+├── netlify.toml                       # Netlify build & SPA redirect configuration
 ├── README.md                          # Portuguese Case Study
 ├── README.en.md                       # English Case Study
 └── package.json

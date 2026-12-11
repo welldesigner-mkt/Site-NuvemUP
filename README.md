@@ -4,7 +4,7 @@
   <strong>🇧🇷 Português</strong> · <a href="./README.en.md">🇺🇸 English Version</a>
 </p>
 
-<a href="https://nuvemup.com/" target="_blank" rel="noreferrer">
+<a href="https://sitenuvemup.netlify.app/" target="_blank" rel="noreferrer">
   <img src="./.github/assets/readme-banner.png" alt="Site NuvemUP — Interface Desktop e Mobile" width="100%" />
 </a>
 
@@ -16,8 +16,11 @@
 **Experiência web e configurador interativo de infraestrutura em nuvem para empresas que operam ERPs sem equipe dedicada de TI.**
 
 <p>
+  <a href="https://sitenuvemup.netlify.app/" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Ver_P%C3%A1gina_Publicada_%E2%86%97-B5FF7B?style=for-the-badge&logo=netlify&logoColor=070A16" alt="Ver Página Publicada" />
+  </a>
   <a href="https://nuvemup.com/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Acessar_Projeto_Online_%E2%86%97-B5FF7B?style=for-the-badge&logo=googlechrome&logoColor=070A16" alt="Acessar Projeto Online" />
+    <img src="https://img.shields.io/badge/Site_Oficial_(nuvemup.com)_%E2%86%97-00E5FF?style=for-the-badge&logo=googlechrome&logoColor=070A16" alt="Site Oficial NuvemUP" />
   </a>
 </p>
 
@@ -91,7 +94,7 @@ A interface foi concebida no **Figma** (Design System, grid de `1440px`, estados
 - **Estados de hover e movimento:** cards e botões usam curva `cubic-bezier(0.2, 0.8, 0.2, 1)` (`0.5s`) com preenchimento gradual lime-to-cyan, respeitando `<MotionConfig reducedMotion="user">`.
 
 <div align="center">
-  <img src="./.github/assets/configurator-preview.png" alt="Configurador Interativo de Plano Personalizado NuvemUp" width="100%" />
+  <img src="./.github/assets/configurator-demo.gif" alt="Demonstração interativa do Configurador de Plano Personalizado NuvemUp" width="100%" />
 </div>
 
 ---
@@ -117,6 +120,7 @@ nuvemup-web-experience/
 │   ├── assets/
 │   │   ├── images/                    # Imagens WebP otimizadas e logotipo principal
 │   │   └── logos/                     # Logotipos dos sistemas ERP integrados
+│   ├── _redirects                     # Regra de fallback SPA para Netlify
 │   └── favicon.svg
 ├── src/
 │   ├── components/
@@ -142,6 +146,7 @@ nuvemup-web-experience/
 │   └── index.css                      # Tokens Tailwind v4 e tipografia Urbanist
 ├── eslint.config.js                   # Regras ESLint 9 para React e TypeScript
 ├── LICENSE                            # Termos de propriedade intelectual (Alterdata Software)
+├── netlify.toml                       # Configuração de build e redirecionamento SPA
 ├── README.md                          # Case Study em Português
 ├── README.en.md                       # Case Study em Inglês
 └── package.json
